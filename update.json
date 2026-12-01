@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "apkUrl": "https://github.com/developer1995m/finance-app-updates/releases/latest/download/FinanceApp-Android-1.0.14.apk",
-  "sha256": "64be42e36f99f0c5e10d9866b04081fab657f8c727ebc5ab60d98ee834193e0c",
-  "notes": "برچسب‌های فارسی پلن‌های اشتراک ۳، ۶ و ۹ ماهه و یک‌ساله در صفحهٔ لایسنس؛ سابقهٔ پیامک‌های ثبت‌شده/رد‌شده/در انتظار، شمارش ردشده‌های فیلتر بانکی و افزودن دستی پیامک؛ به‌روزرسانی امضاشده",
-  "signature": "dfqQl1XUajfQtX8xPTBuNFY08kIWzXV+kHXfZz4qSRorHraKXXB1DATT/TjHIXedEvHMKL7vIY1xokOTBniD3ytV7Esz3OVB9Wc2GPjGpOOsMAlYt1vI8NhZELHzmNZLnM78q5Ki5wtAUZmzu603I9I5oQu3D1NOEyS3VLJGwpTQGKOMHlFjpagJJWDVSBpKrI09fXOtVPYFGQVs5NWWt9PAyL/mnGZmqn0eq7eRwKFpoTIpvF5YpKXEiqCTUjXyHr/baWeqy9Hcr9ctqOy3kGoSLxMmCJkz9KBzsH1wydarN6WS5kMjxhRIca4QmlgL0+9KGLfN8JGucrx9kDR2etrnXC8k+HGTkk4YDAIiywQCbVY0+DUf4K2t01uyU/K+1qg4DV3Fh17Dv8474VUTEsRIaEw1PxitiD9bFGH2GgAX0PQYUcM5H9KkU8mwLaKF/E1Vbt8pW7cW5NaQphdbtIYhmFAHmFLvDDhoDsVHBdmclz2Rh/WuGQi59jllhi3y"
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "apkUrl": "https://github.com/developer1995m/finance-app-updates/releases/latest/download/FinanceApp-Android-1.0.15.apk",
+  "sha256": "29c1695feef4a3f637583d90f4b37dc3daba0b0d1420afc1ce2088059dba9915",
+  "notes": "توضیح کوتاه در کارت لایسنس دربارهٔ کلید تمدید: همین حالا فعال است و از پایان دورهٔ قبلی ادامه پیدا می‌کند؛ به‌روزرسانی امضاشده",
+  "signature": "LXBIgBviAdeZ2zrR1BGlke/s55ow3SOT4o1HjlrAWKz7srgsN0dBQNRuDEhnd4pFAkUeFVcvJif67i6lBudz3/ex+E4fAm8BSpV+0nS5BmQCeVGk3mbjMIY9eEvmiqHcHa+X6GgP0TrhoieBcIbpxTgPwokrbVtFxF+6Lr5Hmn4xzeVPXKwRPaYYkXJWh0kbdTVfPnFHDBdJOxwumKxHloSQiy3tUoFD+yHE32n0FKQz/PKNG2XvmbATPOtA59dhsJ+V1VY3tFLlmZ4WGdOonLFNyZs9118OAEHQwfIaBD/YuV9lGweQaEJnY59PGEVGBsIwdkPrJq7tdVXQyOvXQ7jsvkVByefjLw8Y17/taT+R/zN+n9tCtaeybPd8h3dI7PeWAuXU34qA/pfEPaAFemIxPKSCCidcjDkkYiy9vkK93LgTknSkGTUUZ2g4LqI6kAYT2z2H3rxyv8V02/1tyeJ77ZwnbqQ2APLBrUNlCAjRfVgxSuTUPArjB/5eF+XR"
 }
