@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.15",
-  "apkUrl": "https://github.com/developer1995m/finance-app-updates/releases/latest/download/FinanceApp-Android-1.0.15.apk",
-  "sha256": "29c1695feef4a3f637583d90f4b37dc3daba0b0d1420afc1ce2088059dba9915",
-  "notes": "توضیح کوتاه در کارت لایسنس دربارهٔ کلید تمدید: همین حالا فعال است و از پایان دورهٔ قبلی ادامه پیدا می‌کند؛ به‌روزرسانی امضاشده",
-  "signature": "LXBIgBviAdeZ2zrR1BGlke/s55ow3SOT4o1HjlrAWKz7srgsN0dBQNRuDEhnd4pFAkUeFVcvJif67i6lBudz3/ex+E4fAm8BSpV+0nS5BmQCeVGk3mbjMIY9eEvmiqHcHa+X6GgP0TrhoieBcIbpxTgPwokrbVtFxF+6Lr5Hmn4xzeVPXKwRPaYYkXJWh0kbdTVfPnFHDBdJOxwumKxHloSQiy3tUoFD+yHE32n0FKQz/PKNG2XvmbATPOtA59dhsJ+V1VY3tFLlmZ4WGdOonLFNyZs9118OAEHQwfIaBD/YuV9lGweQaEJnY59PGEVGBsIwdkPrJq7tdVXQyOvXQ7jsvkVByefjLw8Y17/taT+R/zN+n9tCtaeybPd8h3dI7PeWAuXU34qA/pfEPaAFemIxPKSCCidcjDkkYiy9vkK93LgTknSkGTUUZ2g4LqI6kAYT2z2H3rxyv8V02/1tyeJ77ZwnbqQ2APLBrUNlCAjRfVgxSuTUPArjB/5eF+XR"
+  "versionCode": 20,
+  "versionName": "1.0.19",
+  "apkUrl": "https://github.com/developer1995m/finance-app-updates/releases/latest/download/FinanceApp-Android-1.0.19.apk",
+  "sha256": "5dd0001bbecf90af038b8b3c6ff2ac32abc05cdb59169efd0917f30a330f05de",
+  "notes": "اتصال موبایل از WiFi اصلاح شد: با روشن‌کردن «دسترسی شبکه» سرور بدون بستن برنامه خودکار روی آدرس شبکه بالا می‌آید و کد QR دیگر بی‌اثر نیست. همچنین بررسی امضای به‌روزرسانی بازنویسی شد (خطای «امضای دیجیتال معتبر نیست» رفع شد) و چیدمان ردیف تراکنش‌ها/چک‌ها در صفحه‌های موبایل اصلاح شد. داده‌ها با به‌روزرسانی حفظ می‌شوند.",
+  "signature": "qKera7c8yG2yLhNMQApSkGXFACsmWiYPYXGRVs5e9LrJ9JHcgHsJQJ9jUheWfp1EA+ZjByCX2ehOYYD+uHR2+RZEYMDK70FNtEBQCfcqwo4D7RgVHRVy8ooTlfDA0Z0UjWeRzxYrms2p4F1XtxAmAWslvXlRU62EY0E3DDeWfjElUStHzGSSQ8oF3DurnoEZTBe8KcKv0Gi/BxqtRD76Mn637HY3UDXC1vIjL93+LV4kf9mQCgtiFCICxc1pv3ut3AE2gvFCVFN/qRctP16XjOnXa7Ixwck0gArbjBUsF0VlrEQh7KGxycP6lb/8q2hhCFLQSxBBJ9Q8oAb6a80IvZx7dGp9hOuJPiU+lQW/2bj3zqLaq40khy/V2kIxGnjCj0ilz5lSMPSiqtIcR2n9CVnTU5by4ZPL6oGEyXgWu/iHyCeA6A9h30525UgkDXJ0Cc94ibyGGTZLYofpiEaKCqK4uMp9oXhvoAlTj1GafuSmIfB3MY+7wsfGpocjrLXV"
 }
